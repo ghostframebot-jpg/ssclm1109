@@ -1,0 +1,15 @@
+HTTrack3.49-6 launched on Sat, 21 Feb 2026 16:25:29 at https://www.zwire.news/p/kali-linux-cheatsheet?email=asasajjja%40gmail.com#linux-essentials
+(httrack https://www.zwire.news/p/kali-linux-cheatsheet?email=asasajjja%40gmail.com#linux-essentials )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:25:35	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link primary/robots.txt (from primary/primary)
+16:25:35	Warning: 	Retry after error -5 (Unable to get server's address: Name or service not known) at link primary/linux-essentials (from primary/primary)
+16:25:37	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link primary/linux-essentials (from primary/primary)
+16:25:37	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link primary/linux-essentials (from primary/primary)
+
+HTTrack Website Copier/3.49-6 mirror complete in 8 seconds : 7 links scanned, 2 files written (2500044 bytes overall) [303061 bytes received at 37882 bytes/sec], 2500244 bytes transferred using HTTP compression in 3 files, ratio 11%, 1.5 requests per connection
+(2 errors, 2 warnings, 0 messages)

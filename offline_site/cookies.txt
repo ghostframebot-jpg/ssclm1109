@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.zwire.news	TRUE	/	FALSE	1999999999	_orchid_session	e30%3D.fzU38Jc%2Bs7MvjMa9yW4gWMAXcbyARO9q3F9RKJK7OMY
+.www.zwire.news	TRUE	/	FALSE	1999999999	__cf_bm	RN0zHuTUULLAVaypxRfZskMOl9NkLxJZUVOFR0ZbZyE-1771709130-1.0.1.1-S8QBo.iaVpot4XTHr0w_QXdrrW3dtmzsFrnk.UZqLHGdHRc0K5Yt27N9CuNmy5d7VznPZHFe.07TUFAl01klKw50kj_30GIO7d3L3ahYZCU
+www.zwire.news	TRUE	/	FALSE	1999999999	SameSite	None
+
